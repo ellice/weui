@@ -1,0 +1,7 @@
+# 桌面版微信自动化依赖
+# 仅支持 Windows 平台
+
+pywinauto>=0.6.8
+pywin32>=306
+comtypes>=1.2.0
+Pillow>=9.0.0
